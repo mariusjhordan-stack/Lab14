@@ -2,7 +2,7 @@
     <string name="app_name">MindfulDays</string>
     <string name="app_title">MindfulDays</string>
     <string name="app_title_caps">MINDFULDAYS</string>
-    <string name="attitude_counter">Attitude %d of 9</string>
+    <string name="attitude_counter">Attitude %1$d of 9</string>
     <string name="subtitle_attitude_progress">Attitude %1$d of 9</string>
     <string name="default_reflection">"Embracing the present moment is the starting point of all authentic transformation."</string>
     <string name="btn_new_reflection">New Reflection (Gemini AI)</string>
